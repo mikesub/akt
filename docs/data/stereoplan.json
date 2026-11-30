@@ -1,5 +1,374 @@
 [
   {
+    "guid": "c4691b93-51d7-4c18-a896-cb72ee11aea7",
+    "number": 96,
+    "title": "🎶 Стереоплан Троицкого* #96 - \"Исландские мечтатели, норвежский арт-рок и немного блюза\".",
+    "published_at": "2026-11-30T06:00:00.000Z",
+    "url": "https://stereoplantroitsky.mave.digital/ep-98",
+    "mp3_url": "https://api.mave.digital/storage/podcasts/5eb88210-d265-4315-8405-4982ead857cb/episodes/dfe97488-e1a7-4bd8-8c6d-702afd59ced4.mp3",
+    "duration_sec": 3768,
+    "playlist_hash": "2939871823c760d7",
+    "tracks": [
+      {
+        "artist": "Múm",
+        "track": "Only songbirds have a sweet tooth",
+        "album": "HISTORY OF SILENCE",
+        "printed_country": "Iceland",
+        "country": [
+          "IS"
+        ],
+        "printed_label": "Morr Music",
+        "label": [
+          "Morr Music"
+        ],
+        "apple_id": 1835741805,
+        "apple_album_id": 1835741798,
+        "apple_artist_id": 4504094,
+        "mb_id": "80eb1a6b-124e-45d5-a372-065cadaa1c77",
+        "discogs_id": 35227624,
+        "discogs_master_id": 3972944,
+        "discogs_labels": [
+          "Morr Music"
+        ],
+        "discogs_genres": [
+          "Electronic",
+          "Folk, World, & Country"
+        ],
+        "discogs_styles": [
+          "Leftfield",
+          "IDM"
+        ],
+        "year": 2025,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Bar Italia",
+        "track": "Marble Arch",
+        "album": "SOME LIKE IT HOT",
+        "printed_country": "UK",
+        "country": [
+          "GB"
+        ],
+        "printed_label": "Matador",
+        "label": [
+          "Matador"
+        ],
+        "apple_id": 1828640932,
+        "apple_album_id": 1828640923,
+        "apple_artist_id": 1530119740,
+        "mb_id": "71a3a8f9-7f33-4b8b-afb0-73289a5fc139",
+        "discogs_id": 35535625,
+        "discogs_master_id": 4005013,
+        "discogs_labels": [
+          "Matador",
+          "Beat Records"
+        ],
+        "discogs_genres": [
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Indie Rock",
+          "Alternative Rock"
+        ],
+        "year": 2025,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "FM inheit ft Lee Ranaldo",
+        "track": "Alpine Traum",
+        "album": "EXHIBITION OF A DREAM",
+        "printed_country": "Germany/USA",
+        "country": [
+          "DE",
+          "US"
+        ],
+        "printed_label": "Cold Spring",
+        "label": [
+          "Cold Spring"
+        ],
+        "apple_id": null,
+        "mb_id": null,
+        "discogs_id": null,
+        "discogs_master_id": null,
+        "year": null
+      },
+      {
+        "artist": "Alison Goldfrapp",
+        "track": "Strange things happen",
+        "album": "FLUX",
+        "printed_country": "UK",
+        "country": [
+          "GB"
+        ],
+        "printed_label": "Alison Goldfrapp",
+        "label": [
+          "Alison Goldfrapp"
+        ],
+        "apple_id": 1807409635,
+        "apple_album_id": 1807409329,
+        "apple_artist_id": 193499102,
+        "mb_id": "6401322c-c8dc-45fa-95f5-f0bc323b08af",
+        "discogs_id": 34951937,
+        "discogs_master_id": 3939698,
+        "discogs_labels": [
+          "A.G. Records"
+        ],
+        "discogs_genres": [
+          "Electronic",
+          "Pop"
+        ],
+        "discogs_styles": [
+          "Synth-pop",
+          "Electro"
+        ],
+        "year": 2025,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Ulver",
+        "track": "Elephant trunk",
+        "album": "NEVERLAND",
+        "printed_country": "Norway",
+        "country": [
+          "NO"
+        ],
+        "printed_label": "House Of Mythology",
+        "label": [
+          "House Of Mythology"
+        ],
+        "apple_id": 1851960480,
+        "apple_album_id": 1851960475,
+        "apple_artist_id": 429949476,
+        "mb_id": "c2da6b5b-2486-4b92-9741-5a01a36c4cf8",
+        "discogs_id": 36673921,
+        "discogs_master_id": 4085065,
+        "discogs_labels": [
+          "House of Mythology"
+        ],
+        "discogs_genres": [
+          "Electronic"
+        ],
+        "discogs_styles": [
+          "Ambient",
+          "Experimental"
+        ],
+        "year": 2025,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Alan Jack Civilization",
+        "track": "What you’re gonna say",
+        "album": "SO HIGH I’VE BEEN: A EUROPEAN ROCK ANTHOLOGY 1967-1973",
+        "printed_country": "France",
+        "country": [
+          "FR"
+        ],
+        "printed_label": "Grapefruit",
+        "label": [
+          "Grapefruit"
+        ],
+        "apple_id": null,
+        "mb_id": "bdbb3806-6729-41c1-a5f0-4d6d926ae0f2",
+        "discogs_id": null,
+        "discogs_master_id": null,
+        "year": 1970,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Gong",
+        "track": "Change the world (Rational anthem)",
+        "album": "SO HIGH I’VE BEEN: A EUROPEAN ROCK ANTHOLOGY 1967-1973",
+        "printed_country": "France/Australia",
+        "country": [
+          "FR",
+          "AU"
+        ],
+        "printed_label": null,
+        "label": [
+          "Belle Antique",
+          "BYG Records"
+        ],
+        "label_from": "discogs",
+        "apple_id": null,
+        "mb_id": "56c2b5c8-89ce-432e-b81a-7fc20a3e78da",
+        "discogs_id": 11506956,
+        "discogs_master_id": 27604,
+        "discogs_labels": [
+          "Belle Antique",
+          "BYG Records"
+        ],
+        "discogs_genres": [
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Space Rock",
+          "Psychedelic Rock"
+        ],
+        "year": 1970,
+        "year_from": "owner"
+      },
+      {
+        "artist": "Ame Son",
+        "track": "Je veux juste dire",
+        "album": "SO HIGH I’VE BEEN: A EUROPEAN ROCK ANTHOLOGY 1967-1973",
+        "printed_country": "France",
+        "country": [
+          "FR"
+        ],
+        "printed_label": null,
+        "label": [
+          "Spalax Music"
+        ],
+        "label_from": "discogs",
+        "apple_id": 1730730909,
+        "apple_album_id": null,
+        "apple_artist_id": 339977735,
+        "mb_id": "0abf4afa-0a54-492e-b4fb-d333c17931a7",
+        "discogs_id": 25260958,
+        "discogs_master_id": 171079,
+        "discogs_labels": [
+          "Spalax Music"
+        ],
+        "discogs_genres": [
+          "Jazz",
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Psychedelic Rock",
+          "Jazz-Rock",
+          "Prog Rock"
+        ],
+        "year": 1970,
+        "year_from": "owner"
+      },
+      {
+        "artist": "Blue Beard",
+        "track": "Losing you",
+        "album": "SO HIGH I’VE BEEN: A EUROPEAN ROCK ANTHOLOGY 1967-1973",
+        "printed_country": "France/Holland/UK",
+        "country": [
+          "FR",
+          "NL",
+          "GB"
+        ],
+        "printed_label": null,
+        "label": [
+          "Durium",
+          "Durium Marche Estere"
+        ],
+        "label_from": "discogs",
+        "apple_id": 350344755,
+        "apple_album_id": null,
+        "apple_artist_id": 312397926,
+        "mb_id": "70ec6de8-98af-4952-a228-6a08361626a2",
+        "discogs_id": 4237278,
+        "discogs_master_id": 569223,
+        "discogs_labels": [
+          "Durium",
+          "Durium Marche Estere"
+        ],
+        "discogs_genres": [
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Prog Rock",
+          "Blues Rock"
+        ],
+        "year": 1971,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Alice",
+        "track": "Je voudrais habiter le Soleil",
+        "album": "SO HIGH I’VE BEEN: A EUROPEAN ROCK ANTHOLOGY 1967-1973",
+        "printed_country": "France",
+        "country": [
+          "FR"
+        ],
+        "printed_label": null,
+        "label": [
+          "BYG Records"
+        ],
+        "label_from": "discogs",
+        "apple_id": 1659211158,
+        "apple_album_id": null,
+        "apple_artist_id": 1703554079,
+        "mb_id": "a5cbf32d-7b2d-435b-a45c-40babd46cd74",
+        "discogs_id": 2426855,
+        "discogs_master_id": 774297,
+        "discogs_labels": [
+          "BYG Records"
+        ],
+        "discogs_genres": [
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Prog Rock"
+        ],
+        "year": 1971,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Magma",
+        "track": "Kobaïa ist de Hündin",
+        "album": "SO HIGH I’VE BEEN: A EUROPEAN ROCK ANTHOLOGY 1967-1973",
+        "printed_country": "France",
+        "country": [
+          "FR"
+        ],
+        "printed_label": null,
+        "label": null,
+        "apple_id": 1534549991,
+        "apple_album_id": null,
+        "apple_artist_id": 67918583,
+        "mb_id": "7837455a-7ca2-4b4c-8df0-7894107fbf75",
+        "discogs_id": null,
+        "discogs_master_id": null,
+        "year": 1973,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Cormorant Tree Oh",
+        "track": "Pissing stones",
+        "album": "SWOONTIDE",
+        "printed_country": "Ireland",
+        "country": [
+          "IE"
+        ],
+        "printed_label": "Trapped Animal",
+        "label": [
+          "Trapped Animal"
+        ],
+        "apple_id": null,
+        "mb_id": "f19a279a-5b81-434b-afdd-ece64b143d76",
+        "discogs_id": 25110595,
+        "discogs_master_id": null,
+        "discogs_labels": [
+          "Trapped Animal"
+        ],
+        "year": 2022,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Cormorant Tree Oh",
+        "track": "The wrong kind",
+        "album": "MOONISH",
+        "printed_country": "Ireland",
+        "country": [
+          "IE"
+        ],
+        "printed_label": "Trapped Animal",
+        "label": [
+          "Trapped Animal"
+        ],
+        "apple_id": null,
+        "mb_id": "d2d110d7-693f-4a68-9154-595586407d99",
+        "year": 2024,
+        "year_from": "musicbrainz"
+      }
+    ]
+  },
+  {
     "guid": "c928e1ae-ec15-4ac1-989b-db6a68d21aab",
     "number": 95,
     "title": "🎶 Стереоплан Троицкого* #95 - \"Итальянский рок, киномузыка и один из лучших африканских альбомов года\".",
