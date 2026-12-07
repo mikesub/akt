@@ -28,7 +28,7 @@ Options:
   --spellings      Ask claude nothing: propose in labels.json one spelling for each label the archive
                    prints several ways (see below), then set every track's labels again
   --labels-dump <file>  With --spellings: Discogs' labels dump, for the spelling of a label printed
-                   only in lower case (default: the newest in ../discogs/; none to leave it out)
+                   only in lower case (default: the newest in /Volumes/Seagate 2TB/Music/discogs/, if the disk is connected; none to leave it out)
   -h, --help       Show this help
 
 --spellings: a label's spellings are those labelKey joins (src/labels.js: they differ in case,
@@ -66,7 +66,7 @@ try {
   const ids = positionals.length > 0 ? positionals : [...programs(), 'stereoplan'];
   for (const id of ids) if (id !== 'stereoplan') program(id);
   if (values.spellings && positionals.length > 0) throw new Error('--spellings goes over every program: name none');
-  const dump = values['labels-dump'] === 'none' ? null : (values['labels-dump'] ?? newestDump(join(ROOT, '..', 'discogs'), 'labels'));
+  const dump = values['labels-dump'] === 'none' ? null : (values['labels-dump'] ?? newestDump('labels'));
   if (values.spellings && dump && !existsSync(dump)) throw new Error(`no labels dump at ${dump}`);
   opts = { ids, jobs, limit, recode: (values.recode || values.spellings) ?? false, spellings: values.spellings ?? false, dump };
 } catch (err) {
