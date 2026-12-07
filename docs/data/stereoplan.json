@@ -1,5 +1,325 @@
 [
   {
+    "guid": "eef550c4-5f1d-4118-92fd-a3be3366bd6b",
+    "number": 97,
+    "title": "🎶 Стереоплан Троицкого* #97 - \"Психоделический панк, джаз-рок и славянская фолк-троника\".",
+    "published_at": "2026-12-07T06:00:00.000Z",
+    "url": "https://stereoplantroitsky.mave.digital/ep-99",
+    "mp3_url": "https://api.mave.digital/storage/podcasts/5eb88210-d265-4315-8405-4982ead857cb/episodes/0cf5c961-1b94-4de0-8427-ba9c02d8d3ca.mp3",
+    "duration_sec": 3878,
+    "playlist_hash": "2f7de0133aaad18f",
+    "tracks": [
+      {
+        "artist": "The Bevis Frond",
+        "track": "Mossbacks’ dream",
+        "album": "HORRORFUL HEIGHTS",
+        "printed_country": "UK",
+        "country": [
+          "GB"
+        ],
+        "printed_label": "Fire",
+        "label": [
+          "Fire"
+        ],
+        "apple_id": 1853967432,
+        "apple_album_id": 1853967177,
+        "apple_artist_id": 6805930,
+        "mb_id": "3ecb1f60-003e-448e-8700-403c676fe9dc",
+        "year": 2026,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Sarah Maison",
+        "track": "Divad",
+        "album": "DIVAD",
+        "printed_country": "France",
+        "country": [
+          "FR"
+        ],
+        "printed_label": "Capitane",
+        "label": [
+          "Capitane"
+        ],
+        "apple_id": 1820148655,
+        "apple_album_id": 1820148467,
+        "apple_artist_id": 862449425,
+        "mb_id": "1811a135-2c5b-4de6-8a63-3bcd3e370ab9",
+        "discogs_id": 36091327,
+        "discogs_master_id": 4276815,
+        "discogs_labels": [
+          "Capitane Records"
+        ],
+        "discogs_genres": [
+          "Rock",
+          "Folk, World, & Country"
+        ],
+        "discogs_styles": [
+          "Chanson"
+        ],
+        "year": 2025,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Virgin Vampires",
+        "track": "Broken",
+        "album": "VIRGIN VAMPIRES",
+        "printed_country": "UK",
+        "country": [
+          "GB"
+        ],
+        "printed_label": "Circle Music",
+        "label": [
+          "Circle Music"
+        ],
+        "apple_id": 1754696120,
+        "apple_album_id": 1754695848,
+        "apple_artist_id": 1754695709,
+        "mb_id": "39e035c3-3a42-4afe-b738-58d3ea939c64",
+        "year": 2024,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Virgin Vampires",
+        "track": "Are they real, or just me?",
+        "album": "WHORES AND JUDAISM",
+        "printed_country": "UK",
+        "country": [
+          "GB"
+        ],
+        "printed_label": "Rune Serpent",
+        "label": [
+          "Rune Serpent"
+        ],
+        "apple_id": 1821050020,
+        "apple_album_id": 1821050016,
+        "apple_artist_id": 1754695709,
+        "mb_id": null,
+        "discogs_id": 35614528,
+        "discogs_master_id": 4043455,
+        "discogs_labels": [
+          "Rune Serpent Europa"
+        ],
+        "discogs_genres": [
+          "Electronic",
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Goth Rock",
+          "Post-Punk",
+          "Darkwave"
+        ],
+        "year": 2025,
+        "year_from": "discogs"
+      },
+      {
+        "artist": "Slavyk",
+        "track": "Kochamy sie muzyka",
+        "album": "11 SONGS OF LOVE AND SUFFERING",
+        "printed_country": "Poland/Serbia",
+        "country": [
+          "PL",
+          "RS"
+        ],
+        "printed_label": "CPL",
+        "label": [
+          "CPL"
+        ],
+        "apple_id": 6768957288,
+        "apple_album_id": 6768957008,
+        "apple_artist_id": 6768957013,
+        "mb_id": "56564928-7cc7-40f6-bd64-05d6ab54ea49",
+        "year": 2026,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Beefeaters",
+        "track": "Now I know",
+        "album": "SO HIGH I’VE SEEN: A EUROPEAN ROCK ANTHOLOGY 1967-1973",
+        "printed_country": "Denmark",
+        "country": [
+          "DK"
+        ],
+        "printed_label": "Grapefruit",
+        "label": [
+          "Grapefruit"
+        ],
+        "apple_id": 1443307523,
+        "apple_album_id": null,
+        "apple_artist_id": 68069521,
+        "mb_id": "a45f9f62-8399-4890-8730-9e33049e1e08",
+        "discogs_id": 6141249,
+        "discogs_master_id": 709381,
+        "discogs_labels": [
+          "Sonet"
+        ],
+        "discogs_genres": [
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Prog Rock",
+          "Psychedelic Rock"
+        ],
+        "year": 1969,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Oriental Sunshine",
+        "track": "Across your life",
+        "album": "SO HIGH I’VE SEEN: A EUROPEAN ROCK ANTHOLOGY 1967-1973",
+        "printed_country": "Norway",
+        "country": [
+          "NO"
+        ],
+        "printed_label": null,
+        "label": null,
+        "apple_id": 425433524,
+        "apple_album_id": null,
+        "apple_artist_id": 289056119,
+        "mb_id": "4cb1b0c3-9197-475a-8492-c5c66d7dd795",
+        "year": 1970,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Wigwam",
+        "track": "Tombstone Valentine",
+        "album": "SO HIGH I’VE SEEN: A EUROPEAN ROCK ANTHOLOGY 1967-1973",
+        "printed_country": "Finland/UK",
+        "country": [
+          "FI",
+          "GB"
+        ],
+        "printed_label": null,
+        "label": [
+          "Love"
+        ],
+        "label_from": "discogs",
+        "apple_id": 1443433305,
+        "apple_album_id": null,
+        "apple_artist_id": 14830540,
+        "mb_id": "a3187fdb-103d-4990-b67e-fe40ffaeb3b4",
+        "discogs_id": 765745,
+        "discogs_master_id": 31140,
+        "discogs_labels": [
+          "Love Records (4)"
+        ],
+        "discogs_genres": [
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Prog Rock"
+        ],
+        "year": 1970,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Culpeper’s Orchard",
+        "track": "Mountain music pt 1",
+        "album": "SO HIGH I’VE SEEN: A EUROPEAN ROCK ANTHOLOGY 1967-1973",
+        "printed_country": "Denmark",
+        "country": [
+          "DK"
+        ],
+        "printed_label": null,
+        "label": null,
+        "apple_id": 1443298145,
+        "apple_album_id": null,
+        "apple_artist_id": 397765446,
+        "mb_id": "e9dbfb4a-ad6e-4df2-a92f-cecc1661a7b4",
+        "discogs_id": null,
+        "discogs_master_id": null,
+        "year": 1971,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Tasavallan Presidentti",
+        "track": "Weather brightly",
+        "album": "SO HIGH I’VE SEEN: A EUROPEAN ROCK ANTHOLOGY 1967-1973",
+        "printed_country": "Finland",
+        "country": [
+          "FI"
+        ],
+        "printed_label": null,
+        "label": [
+          "Columbia"
+        ],
+        "label_from": "discogs",
+        "apple_id": 723349966,
+        "apple_album_id": null,
+        "apple_artist_id": 98371394,
+        "mb_id": "dca6ccd3-4434-4ddb-ad9e-cde569f46ae7",
+        "discogs_id": 2503661,
+        "discogs_master_id": 518550,
+        "discogs_labels": [
+          "Columbia"
+        ],
+        "discogs_genres": [
+          "Jazz",
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Prog Rock"
+        ],
+        "year": 1971,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Burnin’ Red Ivanhoe",
+        "track": "All about all",
+        "album": "SO HIGH I’VE SEEN: A EUROPEAN ROCK ANTHOLOGY 1967-1973",
+        "printed_country": "Denmark",
+        "country": [
+          "DK"
+        ],
+        "printed_label": null,
+        "label": null,
+        "apple_id": 1443298724,
+        "apple_album_id": null,
+        "apple_artist_id": 397776836,
+        "mb_id": "daf395b9-3d13-4dc4-8623-543ab55840c0",
+        "year": 1971,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Svanfridur",
+        "track": "What’s hidden there?",
+        "album": "SO HIGH I’VE SEEN: A EUROPEAN ROCK ANTHOLOGY 1967-1973",
+        "printed_country": "Iceland",
+        "country": [
+          "IS"
+        ],
+        "printed_label": null,
+        "label": null,
+        "apple_id": 1654437844,
+        "apple_album_id": null,
+        "apple_artist_id": 813675056,
+        "mb_id": "b930f8b1-4d18-4607-a030-3477908635a9",
+        "year": 1972,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Banning Eyre",
+        "track": "First light",
+        "album": "BARE SONGS VOL.1",
+        "printed_country": "USA",
+        "country": [
+          "US"
+        ],
+        "printed_label": "One World",
+        "label": [
+          "One World"
+        ],
+        "apple_id": 1793125830,
+        "apple_album_id": null,
+        "apple_artist_id": 1779361669,
+        "mb_id": null,
+        "discogs_id": null,
+        "discogs_master_id": null,
+        "year": 2024,
+        "year_from": "apple"
+      }
+    ]
+  },
+  {
     "guid": "c4691b93-51d7-4c18-a896-cb72ee11aea7",
     "number": 96,
     "title": "🎶 Стереоплан Троицкого* #96 - \"Исландские мечтатели, норвежский арт-рок и немного блюза\".",
