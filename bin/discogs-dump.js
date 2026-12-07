@@ -61,7 +61,7 @@ labels, as Discogs names them; for a track with a master and no release, the mas
 over the releases dump. Without --write a dry run. Run it again after a new dump.
 
 Options:
-  --masters <file>   The masters dump (default: /Volumes/Seagate 2TB/Music/discogs/discogs_<date>_masters.xml.gz, the newest)
+  --masters <file>   The masters dump (default: the newest in the folder DISCOGS_DUMPS in .env names)
   --artists <file>   The artists dump, for name variations and aliases (default: the newest beside it;
                      --artists none to leave it out)
   --report <file>    Write the report there (default: stdout)
@@ -99,12 +99,12 @@ try {
   }
   const newest = (kind) => newestDump(kind);
   const masters = values.masters ?? newest('masters');
-  if (!masters || !existsSync(masters)) throw new Error('no masters dump: download discogs_<date>_masters.xml.gz from data.discogs.com into /Volumes/Seagate 2TB/Music/discogs/ (is the disk connected?), or name it with --masters');
+  if (!masters || !existsSync(masters)) throw new Error('no masters dump: download discogs_<date>_masters.xml.gz from data.discogs.com into the folder DISCOGS_DUMPS in .env names (is its disk connected?), or name it with --masters');
   const artists = values.artists === 'none' ? null : (values.artists ?? newest('artists'));
   if (artists && !existsSync(artists)) throw new Error(`no artists dump at ${artists}`);
   opts = { masters, artists, report: values.report ?? null, write: values.write ?? false, genres: (values.genres || values.write) ?? false, review: values.review ?? null, years: values.years ?? false, releases: values.releases || values.labels ? newest('releases') : null, labels: values.labels ?? false, matches: values.matches ?? null };
   if (values.releases && values.labels) throw new Error('--releases and --labels are two passes: one at a time');
-  if ((values.releases || values.labels) && !opts.releases) throw new Error('no releases dump: download discogs_<date>_releases.xml.gz from data.discogs.com into /Volumes/Seagate 2TB/Music/discogs/ (is the disk connected?)');
+  if ((values.releases || values.labels) && !opts.releases) throw new Error('no releases dump: download discogs_<date>_releases.xml.gz from data.discogs.com into the folder DISCOGS_DUMPS in .env names (is its disk connected?)');
 } catch (err) {
   process.stderr.write(`${err.message}\n\n${USAGE}`);
   process.exit(2);

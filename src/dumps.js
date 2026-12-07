@@ -3,12 +3,18 @@ import { join } from 'node:path';
 import { createGunzip } from 'node:zlib';
 
 /**
- * Discogs' monthly CC0 data dumps (data.discogs.com), `discogs_<date>_<kind>.xml.gz`, kept on the external
- * disk, never in the repo: read streamed from the .gz, never unpacked (10 GB and more once unpacked).
+ * Discogs' monthly CC0 data dumps (data.discogs.com), `discogs_<date>_<kind>.xml.gz`, kept outside the
+ * repo: read streamed from the .gz, never unpacked (10 GB and more once unpacked).
  */
 
-/** Where the dumps are kept: there only while the disk is connected. */
-export const DUMPS = '/Volumes/Seagate 2TB/Music/discogs';
+try {
+  process.loadEnvFile(join(import.meta.dirname, '..', '.env'));
+} catch (err) {
+  if (err.code !== 'ENOENT') throw err; // no .env: no dumps folder is named
+}
+
+/** Where the dumps are kept: DISCOGS_DUMPS in .env, a folder that may be on a disk not connected now; null when unset. */
+export const DUMPS = process.env.DISCOGS_DUMPS?.trim() || null;
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" };
 
@@ -21,9 +27,9 @@ export const decode = (s) =>
 /** A Discogs artist name without its " (2)" disambiguation and its trailing "*" (an ANV mark). */
 export const discogsName = (name) => name.replace(/\s\(\d+\)$/, '').replace(/\*$/, '').trim();
 
-/** The newest dump of a kind ("masters", "artists") in `dir`, or null: none there, or the disk not connected. */
+/** The newest dump of a kind ("masters", "artists") in `dir`, or null: none there, no folder named, or its disk not connected. */
 export function newestDump(kind, dir = DUMPS) {
-  if (!existsSync(dir)) return null;
+  if (!dir || !existsSync(dir)) return null;
   const files = readdirSync(dir).filter((f) => new RegExp(`^discogs_\\d{8}_${kind}\\.xml\\.gz$`).test(f)).sort();
   return files.length ? join(dir, files.at(-1)) : null;
 }

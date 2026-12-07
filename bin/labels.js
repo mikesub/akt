@@ -28,7 +28,7 @@ Options:
   --spellings      Ask claude nothing: propose in labels.json one spelling for each label the archive
                    prints several ways (see below), then set every track's labels again
   --labels-dump <file>  With --spellings: Discogs' labels dump, for the spelling of a label printed
-                   only in lower case (default: the newest in /Volumes/Seagate 2TB/Music/discogs/, if the disk is connected; none to leave it out)
+                   only in lower case (default: the newest in the folder DISCOGS_DUMPS in .env names, if it is there; none to leave it out)
   -h, --help       Show this help
 
 --spellings: a label's spellings are those labelKey joins (src/labels.js: they differ in case,

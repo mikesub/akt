@@ -15,12 +15,12 @@ const USAGE = `Usage: discogs-years [<program>…] [options]
 List the tracks whose Discogs master (discogs_master_id) is older than their year: a master's year
 is its first edition's, so these are years that may be a reissue's or a remaster's. For the owner
 to review; writes nothing to the data. The masters' years come from Discogs' masters dump (the newest
-discogs_<date>_masters.xml.gz in /Volumes/Seagate 2TB/Music/discogs/), else one API request a master, at most ${API_MAX}
+discogs_<date>_masters.xml.gz in the folder DISCOGS_DUMPS in .env names), else one API request a master, at most ${API_MAX}
 a run; both cached in .cache/discogs-masters.json, so a rerun asks only masters not seen before.
 Every program by default; biggest gap first.
 
 Options:
-  --masters <file>   The masters dump (default: the newest in /Volumes/Seagate 2TB/Music/discogs/; none: the API only)
+  --masters <file>   The masters dump (default: the newest in the folder DISCOGS_DUMPS in .env names; none: the API only)
   -h, --help         Show this help
 `;
 
@@ -69,7 +69,7 @@ if (dump && masters.length > 0) {
 }
 console.log(`${rows.length} tracks with a master, ${masters.length} masters to ask Discogs about`);
 if (masters.length > API_MAX) {
-  console.log(`more than ${API_MAX}: asking none; download Discogs' masters dump into /Volumes/Seagate 2TB/Music/discogs/ (data.discogs.com), or connect the disk`);
+  console.log(`more than ${API_MAX}: asking none; download Discogs' masters dump (data.discogs.com) into the folder DISCOGS_DUMPS in .env names, or connect its disk`);
   masters = [];
 }
 let asked = 0;
