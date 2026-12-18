@@ -69,7 +69,7 @@ function tracksOf(rec) {
 }
 
 /** A release's fields, for one that passed the artist filter. */
-function parseRelease(rec) {
+export function parseRelease(rec) {
   const formats = rec.match(/<formats>([\s\S]*?)<\/formats>/)?.[1] ?? '';
   const descriptions = [...formats.matchAll(/<description>([\s\S]*?)<\/description>/g)].map(([, d]) => decode(d));
   const head = rec.slice(0, rec.indexOf('<title>') >= 0 ? rec.indexOf('<title>') : 0);
@@ -91,7 +91,7 @@ function parseRelease(rec) {
 
 /** A Discogs name's keys as sameArtist compares them (each credited name, plain, no leading "The"), cached: names repeat across millions of releases. */
 const cache = new Map();
-const keysOf = (name) => {
+export const keysOf = (name) => {
   let keys = cache.get(name);
   if (keys) return keys;
   if (cache.size > 300_000) cache.clear();
@@ -101,7 +101,7 @@ const keysOf = (name) => {
 };
 
 /** The host's names as sameArtist compares them: the first, and all of them. */
-const hostNames = (artist) => credited(main(artist)).map(bare).filter(Boolean);
+export const hostNames = (artist) => credited(main(artist)).map(bare).filter(Boolean);
 
 /**
  * The host's first credited name is one of `artists` (by name or ANV, a typo
@@ -110,7 +110,7 @@ const hostNames = (artist) => credited(main(artist)).map(bare).filter(Boolean);
  * names): offline, on every release, it matched a composer's record for
  * "Performer/Composer" and "The Walkers" for "The Frank & Walters".
  */
-function sameArtistOn(host, artists, ids) {
+export function sameArtistOn(host, artists, ids) {
   if (artists.some((a) => a.id && ids.has(a.id))) return true;
   const first = hostNames(host)[0];
   if (!first) return false;

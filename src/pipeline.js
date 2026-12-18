@@ -4,6 +4,7 @@ import { dirname } from 'node:path';
 import { appleStats, doubtLink, findAppleLinks, findOnApple, lookupSongs } from './apple.js';
 import { artistKey, restoreArtist } from './artists.js';
 import { discogsStats, findMaster, findOnDiscogs } from './discogs.js';
+import { findOnLocalDiscogs, localStats } from './discogs-index.js';
 import { findOnMusicBrainz, mbStats } from './musicbrainz.js';
 import { countryCodes, vague } from './countries.js';
 import { labelled } from './labels.js';
@@ -198,7 +199,8 @@ const sources = {
         const found = await findMaster(track.discogs_id);
         return (t) => (t.discogs_id === track.discogs_id ? { ...withoutGenres(t), ...found } : t);
       }
-      const found = await findOnDiscogs(track);
+      // The local index first (src/discogs-index.js), when there is one; online for what it lacks.
+      const found = findOnLocalDiscogs(track) ?? (await findOnDiscogs(track));
       const { year, ...ids } = found;
       return (t) => withYear({ ...withoutGenres(t), ...ids }, episode, year, 'discogs');
     },
@@ -376,6 +378,25 @@ export async function run(
    * hours for the rest of the archive, the dumps having placed the others).
    */
   const fresh = new Set(toParse);
+
+  /**
+   * MusicBrainz failed for a track: Discogs answers from the local index (src/discogs-index.js), if
+   * there is one, rather than wait with the online lookup for MusicBrainz's next answer. Only a match
+   * is kept: a track the index lacks (a release after its dump) is left to the online lookup.
+   */
+  function fromLocalDiscogs(episode, tracks, i) {
+    if ('discogs_id' in tracks[i]) return;
+    try {
+      const found = findOnLocalDiscogs(tracks[i]);
+      if (!found || episode.tracks !== tracks) return;
+      const { year, ...ids } = found;
+      tracks[i] = shape(applyOverrides(shape(labelled(withYear({ ...withoutGenres(tracks[i]), ...ids }, episode, year, 'discogs')))));
+      save(episodes);
+    } catch (err) {
+      console.error(`${nameOf(episode)} local discogs: ${tracks[i].artist} — ${tracks[i].track}: ${err.message}`);
+    }
+  }
+
   async function lookUp(name) {
     const { ask } = sources[name];
     const needs = (track, episode) =>
@@ -408,6 +429,7 @@ export async function run(
         failures++;
         failed.add(`${nameOf(episode)}:${i}`);
         console.error(`${nameOf(episode)} ${name}: ${tracks[i].artist} — ${tracks[i].track}: ${err.message}`);
+        if (name === 'musicbrainz') fromLocalDiscogs(episode, tracks, i);
       }
       if (++done % 100 === 0) console.log(`${name}: ${done} tracks`);
     }
@@ -442,6 +464,9 @@ export async function run(
   }
   if (discogsStats.track + discogsStats.album + discogsStats.missed > 0) {
     console.log(`discogs: ${discogsStats.track} by the track, ${discogsStats.album} by the album, ${discogsStats.missed} not found`);
+  }
+  if (localStats.found + localStats.missed > 0) {
+    console.log(`discogs, local index: ${localStats.found} found, ${localStats.missed} not found (asked online)`);
   }
   if (failures > 0) console.error(`${failures} failed; run again to retry them`);
   return failures;

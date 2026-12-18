@@ -1,3 +1,6 @@
 .env
 .DS_Store
 .cache/
+discogs.sqlite
+discogs.*.sqlite
+discogs.sqlite.building
