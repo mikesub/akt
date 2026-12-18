@@ -58,8 +58,21 @@
         "apple_album_id": null,
         "apple_artist_id": null,
         "mb_id": null,
+        "discogs_id": 5200075,
+        "discogs_master_id": 1643619,
+        "discogs_labels": [
+          "Kaifa Records"
+        ],
+        "discogs_genres": [
+          "Jazz",
+          "Funk / Soul",
+          "Folk, World, & Country"
+        ],
+        "discogs_styles": [
+          "African"
+        ],
         "year": 1976,
-        "year_from": "apple"
+        "year_from": "discogs"
       },
       {
         "artist": "Betty G & Either Orchestra",
@@ -75,6 +88,17 @@
         ],
         "apple_id": null,
         "mb_id": "70b15f52-f2ea-4e68-a2e6-7c9849b4a445",
+        "discogs_id": 36103660,
+        "discogs_master_id": 4097287,
+        "discogs_labels": [
+          "Heavenly Sweetness"
+        ],
+        "discogs_genres": [
+          "Jazz"
+        ],
+        "discogs_styles": [
+          "Spiritual Jazz"
+        ],
         "year": 2025,
         "year_from": "musicbrainz"
       },
@@ -94,6 +118,18 @@
         "apple_album_id": null,
         "apple_artist_id": 5415039,
         "mb_id": "7f723a1d-b088-48b9-8fdf-bc7e73bab957",
+        "discogs_id": 36366643,
+        "discogs_master_id": 4138840,
+        "discogs_labels": [
+          "Mute"
+        ],
+        "discogs_genres": [
+          "Electronic"
+        ],
+        "discogs_styles": [
+          "Ambient",
+          "Experimental"
+        ],
         "year": 2026,
         "year_from": "musicbrainz"
       },
@@ -114,6 +150,12 @@
         "apple_album_id": 1847391687,
         "apple_artist_id": 259440,
         "mb_id": "104527e4-9e63-491c-9209-83b569f1a450",
+        "discogs_id": 37205934,
+        "discogs_master_id": null,
+        "discogs_labels": [
+          "Crammed Discs",
+          "[pias]"
+        ],
         "year": 2026,
         "year_from": "musicbrainz"
       },
@@ -159,6 +201,9 @@
         "apple_id": 1758495841,
         "apple_album_id": null,
         "apple_artist_id": 676236872,
+        "mb_id": null,
+        "discogs_id": null,
+        "discogs_master_id": null,
         "year": 2022,
         "year_from": "apple"
       },
@@ -179,8 +224,14 @@
         "apple_album_id": null,
         "apple_artist_id": 387342938,
         "mb_id": null,
+        "discogs_id": 29456506,
+        "discogs_master_id": null,
+        "discogs_labels": [
+          "Klanggalerie",
+          "Undogmatisch"
+        ],
         "year": 2024,
-        "year_from": "apple"
+        "year_from": "discogs"
       },
       {
         "artist": "Coffin Prick ft Steven Brown",
@@ -197,8 +248,14 @@
         "apple_id": 1812037470,
         "apple_album_id": 1812037381,
         "apple_artist_id": 1686343763,
+        "mb_id": "f42fb05c-ce8a-4b2b-b38e-5400907d6c64",
+        "discogs_id": 34138270,
+        "discogs_master_id": null,
+        "discogs_labels": [
+          "Temporal Drift"
+        ],
         "year": 2025,
-        "year_from": "apple"
+        "year_from": "musicbrainz"
       },
       {
         "artist": "Ida Elina",
@@ -216,6 +273,8 @@
         "apple_album_id": 1838435049,
         "apple_artist_id": 925782219,
         "mb_id": null,
+        "discogs_id": null,
+        "discogs_master_id": null,
         "year": 2025,
         "year_from": "apple"
       },
@@ -235,6 +294,19 @@
         "apple_album_id": 1807567641,
         "apple_artist_id": 1788817894,
         "mb_id": "564cf60f-a5e4-45c1-8661-4098256837f7",
+        "discogs_id": 34312711,
+        "discogs_master_id": 3884461,
+        "discogs_labels": [
+          "Leaf"
+        ],
+        "discogs_genres": [
+          "Electronic",
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Post-Punk",
+          "Coldwave"
+        ],
         "year": 2025,
         "year_from": "musicbrainz"
       },
@@ -254,6 +326,8 @@
         "apple_album_id": 1841317896,
         "apple_artist_id": 419306623,
         "mb_id": null,
+        "discogs_id": null,
+        "discogs_master_id": null,
         "year": 2025,
         "year_from": "apple"
       }
@@ -285,6 +359,26 @@
         "apple_album_id": 1853967177,
         "apple_artist_id": 6805930,
         "mb_id": "3ecb1f60-003e-448e-8700-403c676fe9dc",
+        "discogs_id": 36929244,
+        "discogs_master_id": 4185159,
+        "discogs_labels": [
+          "Fire Records"
+        ],
+        "discogs_genres": [
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Psychedelic Rock",
+          "Classic Rock",
+          "Indie Rock",
+          "Power Pop",
+          "Space Rock",
+          "Garage Rock",
+          "Folk Rock",
+          "Grunge",
+          "Rock & Roll",
+          "Stoner Rock"
+        ],
         "year": 2026,
         "year_from": "musicbrainz"
       },
@@ -335,6 +429,11 @@
         "apple_album_id": 1754695848,
         "apple_artist_id": 1754695709,
         "mb_id": "39e035c3-3a42-4afe-b738-58d3ea939c64",
+        "discogs_id": 32120577,
+        "discogs_master_id": null,
+        "discogs_labels": [
+          "The Circle Music"
+        ],
         "year": 2024,
         "year_from": "musicbrainz"
       },
@@ -388,6 +487,11 @@
         "apple_album_id": 6768957008,
         "apple_artist_id": 6768957013,
         "mb_id": "56564928-7cc7-40f6-bd64-05d6ab54ea49",
+        "discogs_id": 37643526,
+        "discogs_master_id": null,
+        "discogs_labels": [
+          "CPL-Music"
+        ],
         "year": 2026,
         "year_from": "musicbrainz"
       },
@@ -431,11 +535,25 @@
           "NO"
         ],
         "printed_label": null,
-        "label": null,
+        "label": [
+          "Philips"
+        ],
+        "label_from": "discogs",
         "apple_id": 425433524,
         "apple_album_id": null,
         "apple_artist_id": 289056119,
         "mb_id": "4cb1b0c3-9197-475a-8492-c5c66d7dd795",
+        "discogs_id": 4439993,
+        "discogs_master_id": 250932,
+        "discogs_labels": [
+          "Philips"
+        ],
+        "discogs_genres": [
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Psychedelic Rock"
+        ],
         "year": 1970,
         "year_from": "musicbrainz"
       },
@@ -531,11 +649,26 @@
           "DK"
         ],
         "printed_label": null,
-        "label": null,
+        "label": [
+          "Sonet"
+        ],
+        "label_from": "discogs",
         "apple_id": 1443298724,
         "apple_album_id": null,
         "apple_artist_id": 397776836,
         "mb_id": "daf395b9-3d13-4dc4-8623-543ab55840c0",
+        "discogs_id": 1199858,
+        "discogs_master_id": 168179,
+        "discogs_labels": [
+          "Sonet"
+        ],
+        "discogs_genres": [
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Psychedelic Rock",
+          "Prog Rock"
+        ],
         "year": 1971,
         "year_from": "musicbrainz"
       },
@@ -553,6 +686,17 @@
         "apple_album_id": null,
         "apple_artist_id": 813675056,
         "mb_id": "b930f8b1-4d18-4607-a030-3477908635a9",
+        "discogs_id": 2612182,
+        "discogs_master_id": 340875,
+        "discogs_labels": [
+          "Not On Label"
+        ],
+        "discogs_genres": [
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Prog Rock"
+        ],
         "year": 1972,
         "year_from": "musicbrainz"
       },
@@ -943,6 +1087,11 @@
         ],
         "apple_id": null,
         "mb_id": "d2d110d7-693f-4a68-9154-595586407d99",
+        "discogs_id": 32851674,
+        "discogs_master_id": null,
+        "discogs_labels": [
+          "Trapped Animal"
+        ],
         "year": 2024,
         "year_from": "musicbrainz"
       }
@@ -1040,6 +1189,17 @@
         "apple_album_id": 1846471021,
         "apple_artist_id": 1965909,
         "mb_id": "d1b19625-45f5-4f52-ae80-a5048fbb2dd5",
+        "discogs_id": 36570127,
+        "discogs_master_id": 4146325,
+        "discogs_labels": [
+          "Drag City"
+        ],
+        "discogs_genres": [
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Folk Rock"
+        ],
         "year": 2025,
         "year_from": "musicbrainz"
       },
@@ -1161,11 +1321,25 @@
           "IT"
         ],
         "printed_label": null,
-        "label": null,
+        "label": [
+          "Ricordi"
+        ],
+        "label_from": "discogs",
         "apple_id": 1004987781,
         "apple_album_id": null,
         "apple_artist_id": 16540790,
         "mb_id": "6af8b6d4-1bb3-44e1-8fa8-109af8f387f7",
+        "discogs_id": 2989300,
+        "discogs_master_id": 35157,
+        "discogs_labels": [
+          "Ricordi"
+        ],
+        "discogs_genres": [
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Prog Rock"
+        ],
         "year": 1972,
         "year_from": "musicbrainz"
       },
@@ -1178,11 +1352,25 @@
           "IT"
         ],
         "printed_label": null,
-        "label": null,
+        "label": [
+          "Polydor"
+        ],
+        "label_from": "discogs",
         "apple_id": 1541807876,
         "apple_album_id": null,
         "apple_artist_id": 33463625,
         "mb_id": "ddbaa364-9fb5-4c93-8392-f0d4cfae0d6f",
+        "discogs_id": 3965028,
+        "discogs_master_id": 25473,
+        "discogs_labels": [
+          "Polydor"
+        ],
+        "discogs_genres": [
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Prog Rock"
+        ],
         "year": 1972,
         "year_from": "musicbrainz"
       },
@@ -1866,6 +2054,18 @@
         "apple_album_id": 1872712172,
         "apple_artist_id": 1546578726,
         "mb_id": "438fce8d-b43a-41c9-9039-5357bdab82a4",
+        "discogs_id": 37063812,
+        "discogs_master_id": 4204554,
+        "discogs_labels": [
+          "The Flenser"
+        ],
+        "discogs_genres": [
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Experimental",
+          "Indie Rock"
+        ],
         "year": 2026,
         "year_from": "musicbrainz"
       },
@@ -1951,6 +2151,18 @@
         "apple_album_id": 1692925704,
         "apple_artist_id": 13439764,
         "mb_id": "4da5ddbf-167b-4a48-9ea6-165225a81754",
+        "discogs_id": 843413,
+        "discogs_master_id": 94432,
+        "discogs_labels": [
+          "Philips"
+        ],
+        "discogs_genres": [
+          "Rock",
+          "Classical"
+        ],
+        "discogs_styles": [
+          "Symphonic Rock"
+        ],
         "year": 1969,
         "year_from": "musicbrainz"
       },
@@ -2098,6 +2310,8 @@
         "apple_album_id": 1833633660,
         "apple_artist_id": 153046264,
         "mb_id": null,
+        "discogs_id": null,
+        "discogs_master_id": null,
         "year": 2025,
         "year_from": "apple"
       },
@@ -9875,6 +10089,8 @@
         ],
         "apple_id": null,
         "mb_id": null,
+        "discogs_id": null,
+        "discogs_master_id": null,
         "year": 2025,
         "year_from": "owner"
       },
@@ -28441,6 +28657,8 @@
         "label": null,
         "apple_id": null,
         "mb_id": null,
+        "discogs_id": null,
+        "discogs_master_id": null,
         "year": 2023,
         "year_from": "owner"
       },
@@ -35944,6 +36162,8 @@
         "apple_album_id": 1683295886,
         "apple_artist_id": 1683101491,
         "mb_id": "4a908036-1f90-4995-a5e1-ef6e5a34c269",
+        "discogs_id": null,
+        "discogs_master_id": null,
         "year": 2023,
         "year_from": "owner"
       },
