@@ -1,5 +1,265 @@
 [
   {
+    "guid": "eed3e780-f0d5-4c6d-b6cd-15909d663171",
+    "number": 98,
+    "title": "🎶 Стереоплан Троицкого* #98 - \"Проекты Стивена Брауна, эфиопская эстрада и финский госпел\".",
+    "published_at": "2026-12-14T06:00:00.000Z",
+    "url": "https://stereoplantroitsky.mave.digital/ep-100",
+    "mp3_url": "https://api.mave.digital/storage/podcasts/5eb88210-d265-4315-8405-4982ead857cb/episodes/6e2d68c0-6f1a-45a1-8910-3a00722b08e4.mp3",
+    "duration_sec": 3487,
+    "playlist_hash": "5f38c0ed5ab6d27e",
+    "tracks": [
+      {
+        "artist": "Chelsea Wolfe",
+        "track": "Seethe",
+        "album": "THE DARK",
+        "printed_country": "USA",
+        "country": [
+          "US"
+        ],
+        "printed_label": "Loma Vista",
+        "label": [
+          "Loma Vista"
+        ],
+        "apple_id": 6781765832,
+        "apple_album_id": 6781765812,
+        "apple_artist_id": 252188912,
+        "mb_id": "32a151f1-736c-4e91-8ad7-c30e3707bf90",
+        "discogs_id": 38522418,
+        "discogs_master_id": 4347030,
+        "discogs_labels": [
+          "Loma Vista"
+        ],
+        "discogs_genres": [
+          "Rock",
+          "Folk, World, & Country"
+        ],
+        "discogs_styles": [
+          "Folk",
+          "Alternative Rock",
+          "Acoustic"
+        ],
+        "year": 2026,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Muluken Mellesse & Dahlak Band",
+        "track": "Bene mot",
+        "album": "ETHIOPIQUES 31",
+        "printed_country": "Ethiopia",
+        "country": [
+          "ET"
+        ],
+        "printed_label": "Buda",
+        "label": [
+          "Buda"
+        ],
+        "apple_id": 1850589686,
+        "apple_album_id": null,
+        "apple_artist_id": null,
+        "mb_id": null,
+        "year": 1976,
+        "year_from": "apple"
+      },
+      {
+        "artist": "Betty G & Either Orchestra",
+        "track": "Yetezeta roro",
+        "album": "ETHIOPIQUES 32",
+        "printed_country": "Ethiopia",
+        "country": [
+          "ET"
+        ],
+        "printed_label": "Buda",
+        "label": [
+          "Buda"
+        ],
+        "apple_id": null,
+        "mb_id": "70b15f52-f2ea-4e68-a2e6-7c9849b4a445",
+        "year": 2025,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Apparat",
+        "track": "Glimmerine",
+        "album": "A HUMAN OF MAYBE",
+        "printed_country": "Germany",
+        "country": [
+          "DE"
+        ],
+        "printed_label": "Mute",
+        "label": [
+          "Mute"
+        ],
+        "apple_id": 1850997324,
+        "apple_album_id": null,
+        "apple_artist_id": 5415039,
+        "mb_id": "7f723a1d-b088-48b9-8fdf-bc7e73bab957",
+        "year": 2026,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Steven Brown",
+        "track": "Stars",
+        "album": "IN THIS VERY WORLD",
+        "printed_country": "USA/Mexico",
+        "country": [
+          "US",
+          "MX"
+        ],
+        "printed_label": "Crammed",
+        "label": [
+          "Crammed"
+        ],
+        "apple_id": 1847391963,
+        "apple_album_id": 1847391687,
+        "apple_artist_id": 259440,
+        "mb_id": "104527e4-9e63-491c-9209-83b569f1a450",
+        "year": 2026,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Steven Brown",
+        "track": "Waltz Nr.2",
+        "album": "IN THIS VERY WORLD",
+        "printed_country": "USA/Mexico",
+        "country": [
+          "US",
+          "MX"
+        ],
+        "printed_label": "Crammed",
+        "label": [
+          "Crammed"
+        ],
+        "apple_id": 1847391991,
+        "apple_album_id": 1847391687,
+        "apple_artist_id": 259440,
+        "mb_id": "e33b5906-6ad9-4467-a8d8-d008e30618db",
+        "discogs_id": 37205934,
+        "discogs_master_id": null,
+        "discogs_labels": [
+          "Crammed Discs",
+          "[pias]"
+        ],
+        "year": 2026,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Ensemble Kafka",
+        "track": "El feo",
+        "album": "ENSEMBLE KAFKA",
+        "printed_country": "Mexico/USA",
+        "country": [
+          "MX",
+          "US"
+        ],
+        "printed_label": "Klanggalerie",
+        "label": [
+          "Klanggalerie"
+        ],
+        "apple_id": 1758495841,
+        "apple_album_id": null,
+        "apple_artist_id": 676236872,
+        "year": 2022,
+        "year_from": "apple"
+      },
+      {
+        "artist": "Mirco Magnani ft Steven Brown",
+        "track": "Zarathustras Untergang",
+        "album": "ZARATHUSTRA: DER GROSSE MITTAG",
+        "printed_country": "Italy/USA",
+        "country": [
+          "IT",
+          "US"
+        ],
+        "printed_label": "Klanggalerie",
+        "label": [
+          "Klanggalerie"
+        ],
+        "apple_id": 1728468554,
+        "apple_album_id": null,
+        "apple_artist_id": 387342938,
+        "mb_id": null,
+        "year": 2024,
+        "year_from": "apple"
+      },
+      {
+        "artist": "Coffin Prick ft Steven Brown",
+        "track": "Work",
+        "album": "LOOSE ENCHANTMENT",
+        "printed_country": "USA",
+        "country": [
+          "US"
+        ],
+        "printed_label": "Temporal Drift",
+        "label": [
+          "Temporal Drift"
+        ],
+        "apple_id": 1812037470,
+        "apple_album_id": 1812037381,
+        "apple_artist_id": 1686343763,
+        "year": 2025,
+        "year_from": "apple"
+      },
+      {
+        "artist": "Ida Elina",
+        "track": "En koskaan",
+        "album": "UNDER THE NORTHERN SKIES",
+        "printed_country": "Finland",
+        "country": [
+          "FI"
+        ],
+        "printed_label": "Hello World",
+        "label": [
+          "Hello World"
+        ],
+        "apple_id": 1838435107,
+        "apple_album_id": 1838435049,
+        "apple_artist_id": 925782219,
+        "mb_id": null,
+        "year": 2025,
+        "year_from": "apple"
+      },
+      {
+        "artist": "The Sick Man Of Europe",
+        "track": "Transactional",
+        "album": "THE SICK MAN OF EUROPE",
+        "printed_country": "UK",
+        "country": [
+          "GB"
+        ],
+        "printed_label": "The Leaf Label",
+        "label": [
+          "Leaf"
+        ],
+        "apple_id": 1807567643,
+        "apple_album_id": 1807567641,
+        "apple_artist_id": 1788817894,
+        "mb_id": "564cf60f-a5e4-45c1-8661-4098256837f7",
+        "year": 2025,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Aulaga Folk",
+        "track": "Romance del romerito verde",
+        "album": "A PRIMERA VISTA",
+        "printed_country": "Spain",
+        "country": [
+          "ES"
+        ],
+        "printed_label": "Rock CD",
+        "label": [
+          "Rock CD"
+        ],
+        "apple_id": 1841318172,
+        "apple_album_id": 1841317896,
+        "apple_artist_id": 419306623,
+        "mb_id": null,
+        "year": 2025,
+        "year_from": "apple"
+      }
+    ]
+  },
+  {
     "guid": "eef550c4-5f1d-4118-92fd-a3be3366bd6b",
     "number": 97,
     "title": "🎶 Стереоплан Троицкого* #97 - \"Психоделический панк, джаз-рок и славянская фолк-троника\".",
