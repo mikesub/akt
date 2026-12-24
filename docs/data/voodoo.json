@@ -31484,7 +31484,7 @@
         "year_from": "musicbrainz"
       },
       {
-        "artist": "Yasmin Hamdan",
+        "artist": "Yasmine Hamdan",
         "track": "Nediya",
         "album": "Ya Nass",
         "printed_country": "Lebanon/France",
@@ -31500,8 +31500,6 @@
         "apple_album_id": 628030477,
         "apple_artist_id": 309623351,
         "mb_id": "e1e4c993-a935-4878-9bad-15cf8e26490f",
-        "discogs_id": null,
-        "discogs_master_id": null,
         "year": 2012,
         "year_from": "musicbrainz"
       },

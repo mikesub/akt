@@ -1,5 +1,364 @@
 [
   {
+    "guid": "d43f6e12-17a0-430a-a3c2-41a9b0c048a5",
+    "number": 99,
+    "title": "🎶 Стереоплан Троицкого* #99 - \"Актуальная музыка из Ливана, претендент на звание \"альбом года\" и странный синти-поп из Нью-Йорка\".",
+    "published_at": "2026-12-21T06:00:00.000Z",
+    "url": "https://stereoplantroitsky.mave.digital/ep-101",
+    "mp3_url": "https://api.mave.digital/storage/podcasts/5eb88210-d265-4315-8405-4982ead857cb/episodes/e1bd62c1-b087-412c-b8e5-8f4574b7263c.mp3",
+    "duration_sec": 3503,
+    "playlist_hash": "83ab2df1479e6e40",
+    "tracks": [
+      {
+        "artist": "Marlon Magnée",
+        "track": "Le son de ta voix",
+        "album": "DARK STAR",
+        "printed_country": "France",
+        "country": [
+          "FR"
+        ],
+        "printed_label": "Disque Pointu",
+        "label": [
+          "Disque Pointu"
+        ],
+        "apple_id": 1858982751,
+        "apple_album_id": 1858982242,
+        "apple_artist_id": 473521297,
+        "discogs_id": 36707809,
+        "discogs_master_id": 4302174,
+        "discogs_labels": [
+          "Disque Pointu"
+        ],
+        "discogs_genres": [
+          "Electronic",
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Alternative Rock",
+          "Psychobilly"
+        ],
+        "year": 2026,
+        "year_from": "discogs"
+      },
+      {
+        "artist": "Marlon Magnée",
+        "track": "Ciao la vie",
+        "album": "DARK STAR",
+        "printed_country": "France",
+        "country": [
+          "FR"
+        ],
+        "printed_label": "Disque Pointu",
+        "label": [
+          "Disque Pointu"
+        ],
+        "apple_id": 1858982768,
+        "apple_album_id": 1858982242,
+        "apple_artist_id": 473521297,
+        "mb_id": "e1a083e7-feea-4924-94f6-1e9dc164471f",
+        "discogs_id": 36707809,
+        "discogs_master_id": 4302174,
+        "discogs_labels": [
+          "Disque Pointu"
+        ],
+        "discogs_genres": [
+          "Electronic",
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Alternative Rock",
+          "Psychobilly"
+        ],
+        "year": 2026,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Carla Del Forno",
+        "track": "Nighttime",
+        "album": "CONFESSION",
+        "printed_country": "Australia",
+        "country": [
+          "AU"
+        ],
+        "printed_label": "Kallista",
+        "label": [
+          "Kallista"
+        ],
+        "apple_id": 1875260550,
+        "apple_album_id": 1875260543,
+        "apple_artist_id": 1097759040,
+        "mb_id": null,
+        "discogs_id": null,
+        "discogs_master_id": null,
+        "year": 2026,
+        "year_from": "apple"
+      },
+      {
+        "artist": "Home Front",
+        "track": "Dancing with anxiety",
+        "album": "WATCH IT DIE",
+        "printed_country": "Canada",
+        "country": [
+          "CA"
+        ],
+        "printed_label": "La Vida Es Un Mus",
+        "label": [
+          "La Vida Es Un Mus"
+        ],
+        "apple_id": 1828414497,
+        "apple_album_id": 1828414457,
+        "apple_artist_id": 284916554,
+        "mb_id": null,
+        "discogs_id": 35753350,
+        "discogs_master_id": 4037086,
+        "discogs_labels": [
+          "La Vida Es Un Mus"
+        ],
+        "discogs_genres": [
+          "Electronic",
+          "Rock"
+        ],
+        "discogs_styles": [
+          "Post-Punk",
+          "New Wave",
+          "Punk",
+          "Synthwave"
+        ],
+        "year": 2025,
+        "year_from": "discogs"
+      },
+      {
+        "artist": "Yasmine Hamdan",
+        "track": "Hon",
+        "album": "I REMEMBER I FORGET",
+        "printed_country": "Lebanon/France",
+        "country": [
+          "LB",
+          "FR"
+        ],
+        "printed_label": "Crammed",
+        "label": [
+          "Crammed"
+        ],
+        "apple_id": null,
+        "mb_id": "0dec6afe-b57c-4f78-ae02-eed6f147ec40",
+        "year": 2025,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "The Wanton Bishops",
+        "track": "Beirut",
+        "album": "UNDER THE SUN",
+        "printed_country": "Lebanon",
+        "country": [
+          "LB"
+        ],
+        "printed_label": "Gnu Roam",
+        "label": [
+          "Gnu Roam"
+        ],
+        "apple_id": 1695926468,
+        "apple_album_id": 1695926464,
+        "apple_artist_id": 589540674,
+        "mb_id": "982adfb1-80a8-414c-a83e-63bbe62867ba",
+        "discogs_id": 29161708,
+        "discogs_master_id": 3499830,
+        "discogs_labels": [
+          "Gnu Roam",
+          "Kartel Music Group"
+        ],
+        "discogs_genres": [
+          "Rock",
+          "Blues"
+        ],
+        "discogs_styles": [],
+        "year": 2023,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Snakeskin",
+        "track": "Bodies",
+        "album": "THEY KEPT OUR PHOTOGRAPHS",
+        "printed_country": "Lebanon",
+        "country": [
+          "LB"
+        ],
+        "printed_label": "Mais Um",
+        "label": [
+          "Mais Um"
+        ],
+        "apple_id": 1756403281,
+        "apple_album_id": 1756403278,
+        "apple_artist_id": 1737980119,
+        "mb_id": "08e1f461-3925-4605-aa94-4e45bb58e5a1",
+        "discogs_id": 31891231,
+        "discogs_master_id": null,
+        "discogs_labels": [
+          "Mais Um Discos"
+        ],
+        "year": 2024,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Snakeskin",
+        "track": "Blindsided",
+        "album": "WE LIVE IN SAND",
+        "printed_country": "Lebanon",
+        "country": [
+          "LB"
+        ],
+        "printed_label": "Ruptured",
+        "label": [
+          "Ruptured"
+        ],
+        "apple_id": 1831490435,
+        "apple_album_id": 1831490432,
+        "apple_artist_id": 1737980119,
+        "mb_id": "d067ca43-812d-4301-bb5b-9f6860867ad5",
+        "discogs_id": 35001110,
+        "discogs_master_id": null,
+        "discogs_labels": [
+          "Ruptured",
+          "Beacon Sound"
+        ],
+        "year": 2025,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Prefaces",
+        "track": "Bezreh",
+        "album": "ACQUA MARINA",
+        "printed_country": "Lebanon",
+        "country": [
+          "LB"
+        ],
+        "printed_label": "Hisstology",
+        "label": [
+          "Hisstology"
+        ],
+        "apple_id": 1820885108,
+        "apple_album_id": 1820885104,
+        "apple_artist_id": 1641147323,
+        "mb_id": "ff202e5c-b5e3-4dc6-98c0-847ce5761417",
+        "discogs_id": 34717311,
+        "discogs_master_id": null,
+        "discogs_labels": [
+          "Ruptured",
+          "Hisstology"
+        ],
+        "year": 2025,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Prefaces",
+        "track": "Firan",
+        "album": "ACQUA MARINA",
+        "printed_country": "Lebanon",
+        "country": [
+          "LB"
+        ],
+        "printed_label": "Hisstology",
+        "label": [
+          "Hisstology"
+        ],
+        "apple_id": 1820885109,
+        "apple_album_id": 1820885104,
+        "apple_artist_id": 1641147323,
+        "mb_id": "55536430-9afd-4c3a-93dd-c06aa5f929cb",
+        "discogs_id": 34717311,
+        "discogs_master_id": null,
+        "discogs_labels": [
+          "Ruptured",
+          "Hisstology"
+        ],
+        "year": 2025,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Pictish Trail",
+        "track": "Battery pack",
+        "album": "LIFE SLIME",
+        "printed_country": "UK",
+        "country": [
+          "GB"
+        ],
+        "printed_label": "Fire",
+        "label": [
+          "Fire"
+        ],
+        "apple_id": 1862132009,
+        "apple_album_id": 1862131774,
+        "apple_artist_id": 662886644,
+        "mb_id": "d527e7b0-5540-4dd9-a295-811fb4737bc5",
+        "discogs_id": 35587477,
+        "discogs_master_id": 4067251,
+        "discogs_labels": [
+          "Fire Records",
+          "Lost Map Records"
+        ],
+        "discogs_genres": [
+          "Pop"
+        ],
+        "discogs_styles": [
+          "Indie Pop"
+        ],
+        "year": 2026,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "Miss Grit",
+        "track": "Mind disaster",
+        "album": "UNDER MY UMBRELLA",
+        "printed_country": "USA",
+        "country": [
+          "US"
+        ],
+        "printed_label": "Mute",
+        "label": [
+          "Mute"
+        ],
+        "apple_id": 1869097126,
+        "apple_album_id": 1869097120,
+        "apple_artist_id": 1441850500,
+        "mb_id": "207f621a-761c-40d4-9320-87a8340ee900",
+        "discogs_id": 37214865,
+        "discogs_master_id": 4212720,
+        "discogs_labels": [
+          "Mute"
+        ],
+        "discogs_genres": [
+          "Rock",
+          "Pop"
+        ],
+        "discogs_styles": [
+          "Indie Pop",
+          "Indie Rock"
+        ],
+        "year": 2026,
+        "year_from": "musicbrainz"
+      },
+      {
+        "artist": "The Mamas & The Papas",
+        "track": "California Dreamin’",
+        "album": "IF YOU BELIEVE YOUR EYES AND EARS",
+        "printed_country": "USA",
+        "country": [
+          "US"
+        ],
+        "printed_label": "Dunhill",
+        "label": [
+          "Dunhill"
+        ],
+        "apple_id": 1425259894,
+        "apple_album_id": null,
+        "apple_artist_id": 62313,
+        "mb_id": "0d03f94c-ea55-4b77-b4b4-7b42d993d473",
+        "year": 1965,
+        "year_from": "musicbrainz"
+      }
+    ]
+  },
+  {
     "guid": "eed3e780-f0d5-4c6d-b6cd-15909d663171",
     "number": 98,
     "title": "🎶 Стереоплан Троицкого* #98 - \"Проекты Стивена Брауна, эфиопская эстрада и финский госпел\".",

@@ -58983,6 +58983,8 @@
         ],
         "label_from": "discogs",
         "apple_id": 1677683123,
+        "apple_album_id": null,
+        "apple_artist_id": 115746366,
         "mb_id": "35ff5f03-bb9b-4df1-ae5b-a5d9faea70a2",
         "discogs_id": 2218214,
         "discogs_master_id": 254313,
@@ -110373,7 +110375,7 @@
         "year_from": "musicbrainz"
       },
       {
-        "artist": "Jasmine Hamdan",
+        "artist": "Yasmine Hamdan",
         "track": "La ba' den",
         "album": "Al Jamilat",
         "printed_country": "Lebanon/France",
@@ -110382,15 +110384,30 @@
           "FR"
         ],
         "printed_label": null,
-        "label": null,
+        "label": [
+          "Hostess Entertainment Unlimited"
+        ],
+        "label_from": "discogs",
         "apple_id": 1202197855,
         "apple_album_id": 1202197774,
         "apple_artist_id": 309623351,
-        "mb_id": null,
-        "discogs_id": null,
-        "discogs_master_id": null,
+        "discogs_id": 9992346,
+        "discogs_master_id": 1155915,
+        "discogs_labels": [
+          "Hostess Entertainment Unlimited"
+        ],
+        "discogs_genres": [
+          "Rock",
+          "Pop",
+          "Folk, World, & Country"
+        ],
+        "discogs_styles": [
+          "Chanson",
+          "Folk",
+          "Soft Rock"
+        ],
         "year": 2017,
-        "year_from": "apple"
+        "year_from": "discogs"
       },
       {
         "artist": "Autobahn",
