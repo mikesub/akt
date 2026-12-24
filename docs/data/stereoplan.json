@@ -140,7 +140,9 @@
         "label": [
           "Crammed"
         ],
-        "apple_id": null,
+        "apple_id": 1797775017,
+        "apple_album_id": null,
+        "apple_artist_id": 309623351,
         "mb_id": "0dec6afe-b57c-4f78-ae02-eed6f147ec40",
         "year": 2025,
         "year_from": "musicbrainz"
